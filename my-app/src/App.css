@@ -1,0 +1,71 @@
+:root {
+  --background-color: white;
+  --color-extralight-green: #f0ffb9;
+  --color-light-green: #b2d235;
+  --color-transparent: #0005;
+  --text-color: black;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+.main {
+  display: flex;
+  flex-direction: row;
+}
+
+.hr {
+  border-color: var(--color-extralight-green);
+  min-height: 500px;
+}
+
+.modal-backdrop {
+  background-color: var(--color-transparent);
+  height: 100%;
+  left: 0;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 2;
+}
+
+.modal {
+  background-color: var(--background-color);
+  border-radius: 10px;
+  height: 150px;
+  left: 20%;
+  position: fixed;
+  top: 20%;
+  width: 1030px;
+  z-index: 3;
+}
+
+.ui-func {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  justify-content: space-between;
+  margin: 10px;
+  width: 1000px;
+}
+
+.input {
+  border-radius: 30px;
+  border: none;
+  margin: 10px;
+  padding: 20px;
+  width: 85%;
+}
+
+.close-modal {
+  background-color: red;
+  color: var(--background-color);
+}
+
+.submit-input {
+  background-color: var(--color-light-green);
+  color: var(--background-color);
+  margin: 20px;
+}

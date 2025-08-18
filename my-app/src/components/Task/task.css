@@ -1,0 +1,38 @@
+:root {
+  --color-light-gray: #e3e3e3;
+  --color-extralight-green: #f0ffb9;
+}
+
+.task {
+  border: 1px solid var(--color-light-gray);
+  border-left: none;
+  border-radius: 15px;
+  border-right: none;
+  border-top: none;
+  display: flex;
+  flex-direction: row;
+  margin-left: 20px;
+  padding: 10px;
+  width: 1000px;
+}
+
+.task:hover {
+  background-color: var(--color-extralight-green);
+  color: black;
+}
+
+.delete {
+  border-radius: 10px;
+  overflow: hidden;
+  padding: 0;
+}
+
+.extensions {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.input {
+  width: 900px;
+}
